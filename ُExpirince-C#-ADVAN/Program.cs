@@ -13,7 +13,7 @@ class program
 
         BookFunctions bookFunctions = new BookFunctions();
 
-        GetBookDetailDelegate priceDelegate = new GetBookDetailDelegate(bookFunctions.Getprice);
+        GetBookDetailDelegate priceDelegate = new GetBookDetailDelegate(bookFunctions.Getprice); 
         LibraryEngine.ProcessBooks(books, priceDelegate);
 
         Func<Book, string> priceLambda = b => b.Price.ToString("C");
